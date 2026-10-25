@@ -11,3 +11,9 @@ body{background:radial-gradient(ellipse at 88% 12%,#57171c35,transparent 40%),#0
 .updates{padding:75px 0}.update-status{color:#ff5559}.update-list article{border-color:#30343c}.feedback{border:1px solid #57282f;background:radial-gradient(ellipse at 100% 50%,#6d1d2544,transparent 75%),#131318;border-radius:10px;padding:39px 42px}.feedback .eyebrow{color:#ff5559}.feedback p:last-child{color:#b5b7c0}.feedback h2{color:#f4f4f6}footer{border-color:#252931}.footer-top nav{color:#b3b6c0}.footer-bottom{color:#7f8591}.skip{background:#fff;color:#111}a:focus-visible,summary:focus-visible{outline-color:#ff7277}
 @media(max-width:950px){.hero{gap:26px}.road-art{height:440px}.actions{gap:18px}.feedback{padding:34px}}
 @media(max-width:700px){.hero{padding:38px 0 44px;gap:30px}h1{font-size:clamp(40px,11.3vw,58px);letter-spacing:-2px}.road-art{height:350px;border-radius:10px 45px 10px 45px}.label-one{top:52px;left:18px}.label-two{bottom:65px;right:20px}.pin-one{top:145px}.pin-two{top:40px}.compass{top:15px;right:15px}.art-caption{left:25px;bottom:24px}.beta-section{padding:43px 0}.beta-intro{font-size:16px}.feedback{padding:29px 25px}.updates{padding:48px 0}.section-heading h2{margin-bottom:5px}.brand{font-size:22px}.brand-icon{width:32px;height:34px}}
+
+/* Tester release notes use the existing update column and theme colors. */
+.tester-checks{padding-left:1.35em;color:var(--muted);font-size:15px}
+.tester-checks li{padding-left:.25em;margin-bottom:16px}
+.tester-checks strong{color:var(--ink)}
+#android-tester-update .button{max-width:100%;white-space:normal;overflow-wrap:anywhere}
